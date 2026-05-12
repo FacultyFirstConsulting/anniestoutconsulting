@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<!-- saved from url=(0228)file:///Users/annie/Library/Application%20Support/Claude/local-agent-mode-sessions/feb7b105-7e25-42a3-8dec-45b6423e3882/e420be90-108e-4f2a-875e-007307331834/local_6f508a27-d790-4436-9148-771cf1206de5/outputs/website_preview.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Annie Stout Consulting — Entrepreneurship LLC Diagnostics &amp; Redesign</title>
+<style>
+  :root {
+    --navy: #1F3864;
+    --blue: #2E75B6;
+    --lightblue: #EAF1F8;
+    --grey: #404040;
+    --lightgrey: #F2F2F2;
+    --bg: #FAFAFA;
+    --white: #FFFFFF;
+    --accent: #ED7D31;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--grey);
+    background: var(--bg);
+  }
+  .container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+
+  /* NAVIGATION */
+  nav {
+    position: sticky; top: 0; z-index: 100;
+    background: var(--white);
+    border-bottom: 1px solid #E5E5E5;
+    padding: 18px 0;
+  }
+  nav .container { display: flex; justify-content: space-between; align-items: center; }
+  nav .logo {
+    font-size: 18px; font-weight: 700; color: var(--navy);
+    letter-spacing: -0.3px;
+  }
+  nav .logo span { color: var(--accent); }
+  nav ul { display: flex; list-style: none; gap: 32px; }
+  nav a {
+    color: var(--grey);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: color 0.2s;
+  }
+  nav a:hover { color: var(--navy); }
+  nav .cta {
+    background: var(--navy); color: var(--white) !important;
+    padding: 9px 18px; border-radius: 6px;
+    font-size: 14px;
+  }
+  nav .cta:hover { background: var(--blue); }
+
+  /* SECTION DIVIDER */
+  section { padding: 90px 0; border-bottom: 1px solid #EEEEEE; }
+  section:last-of-type { border-bottom: none; }
+
+  /* HERO */
+  .hero { background: linear-gradient(135deg, #EAF1F8 0%, #FAFAFA 100%); padding: 120px 0 100px; }
+  .hero h1 {
+    font-size: 52px; line-height: 1.15; color: var(--navy);
+    font-weight: 800; letter-spacing: -1.2px; max-width: 880px;
+    margin-bottom: 28px;
+  }
+  .hero .subhead {
+    font-size: 22px; color: var(--grey); max-width: 720px;
+    margin-bottom: 40px; font-weight: 400; line-height: 1.5;
+  }
+  .hero .cta-group { display: flex; gap: 16px; flex-wrap: wrap; }
+  .btn {
+    display: inline-block; padding: 14px 28px;
+    border-radius: 6px; font-size: 16px; font-weight: 600;
+    text-decoration: none; transition: all 0.2s;
+    cursor: pointer; border: none;
+  }
+  .btn-primary { background: var(--navy); color: var(--white); }
+  .btn-primary:hover { background: var(--blue); transform: translateY(-1px); }
+  .btn-secondary {
+    background: transparent; color: var(--navy);
+    border: 2px solid var(--navy);
+  }
+  .btn-secondary:hover { background: var(--navy); color: var(--white); }
+
+  /* H2 STYLING */
+  h2 {
+    font-size: 36px; color: var(--navy); font-weight: 700;
+    margin-bottom: 20px; letter-spacing: -0.5px;
+  }
+  h2.center { text-align: center; }
+  .lede { font-size: 18px; max-width: 780px; margin: 0 auto 50px; text-align: center; color: var(--grey); }
+
+  /* THREE-COLUMN */
+  .three-col {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    margin-top: 50px;
+  }
+  .card {
+    background: var(--white);
+    padding: 36px 28px;
+    border-radius: 10px;
+    border-top: 4px solid var(--accent);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .card:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+  .card h3 {
+    color: var(--navy); font-size: 14px; letter-spacing: 1.5px;
+    text-transform: uppercase; margin-bottom: 16px; font-weight: 700;
+  }
+  .card p { font-size: 15px; line-height: 1.7; }
+
+  /* TWO-COLUMN (About) */
+  .two-col { display: grid; grid-template-columns: 2fr 1fr; gap: 60px; align-items: start; }
+  .sidebar {
+    background: var(--lightblue);
+    padding: 28px;
+    border-radius: 10px;
+  }
+  .sidebar h4 {
+    color: var(--navy); font-size: 13px; letter-spacing: 1.5px;
+    text-transform: uppercase; margin-bottom: 16px;
+  }
+  .sidebar ul { list-style: none; }
+  .sidebar li {
+    padding: 9px 0;
+    border-bottom: 1px solid rgba(31, 56, 100, 0.1);
+    font-size: 14px;
+  }
+  .sidebar li:last-child { border-bottom: none; }
+  .sidebar li strong { color: var(--navy); display: block; font-size: 12px; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 2px; }
+
+  .prose p { margin-bottom: 18px; font-size: 16px; line-height: 1.75; color: var(--grey); }
+  .prose p.callout {
+    border-left: 4px solid var(--accent);
+    padding-left: 20px;
+    font-style: italic;
+    color: var(--navy);
+    font-size: 17px;
+  }
+
+  /* APPROACH - Eight Dimensions */
+  .eight-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-top: 40px;
+  }
+  .dim {
+    background: var(--white);
+    padding: 22px 20px;
+    border-radius: 8px;
+    border-left: 4px solid var(--blue);
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--navy);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.03);
+  }
+
+  /* Timeline */
+  .timeline {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 12px;
+    margin-top: 40px;
+  }
+  .step {
+    background: var(--white);
+    padding: 24px 16px;
+    border-radius: 8px;
+    text-align: center;
+    border-top: 3px solid var(--blue);
+  }
+  .step .num {
+    display: inline-block;
+    background: var(--navy);
+    color: var(--white);
+    width: 32px; height: 32px;
+    border-radius: 50%;
+    line-height: 32px;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  .step h4 {
+    color: var(--navy); font-size: 13px; margin-bottom: 6px;
+    letter-spacing: 0.5px; text-transform: uppercase;
+  }
+  .step p { font-size: 13px; line-height: 1.5; }
+
+  /* Pricing */
+  .pricing {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 40px;
+  }
+  .price-card {
+    background: var(--white);
+    padding: 36px 28px;
+    border-radius: 10px;
+    border: 2px solid #E5E5E5;
+    text-align: center;
+    transition: all 0.2s;
+  }
+  .price-card.featured {
+    border-color: var(--accent);
+    transform: scale(1.04);
+    box-shadow: 0 12px 32px rgba(0,0,0,0.1);
+  }
+  .price-card h3 {
+    color: var(--navy); font-size: 18px;
+    margin-bottom: 10px; font-weight: 700;
+  }
+  .price-card .price {
+    font-size: 38px; font-weight: 800;
+    color: var(--navy); margin: 14px 0;
+  }
+  .price-card .duration { color: #888; font-size: 14px; margin-bottom: 20px; }
+  .price-card p { font-size: 14px; line-height: 1.6; margin-bottom: 0; }
+  .price-card .badge {
+    background: var(--accent); color: var(--white);
+    font-size: 11px; padding: 4px 10px;
+    border-radius: 12px; letter-spacing: 1px;
+    text-transform: uppercase; display: inline-block;
+    margin-bottom: 8px;
+  }
+
+  /* Lead Magnet block */
+  .lead-magnet {
+    background: var(--navy);
+    color: var(--white);
+    padding: 70px 40px;
+    border-radius: 14px;
+    text-align: center;
+  }
+  .lead-magnet h2 { color: var(--white); margin-bottom: 16px; }
+  .lead-magnet p { font-size: 17px; max-width: 600px; margin: 0 auto 28px; opacity: 0.92; }
+  .lead-magnet .btn { background: var(--accent); color: var(--white); }
+  .lead-magnet .btn:hover { background: #D86A1F; }
+
+  /* Articles */
+  .articles {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    margin-top: 40px;
+  }
+  .article-card {
+    background: var(--white);
+    padding: 28px;
+    border-radius: 10px;
+    border-bottom: 4px solid var(--blue);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  }
+  .article-card .tag {
+    color: var(--accent); font-size: 12px; letter-spacing: 1.5px;
+    text-transform: uppercase; font-weight: 700; margin-bottom: 12px;
+  }
+  .article-card h3 {
+    color: var(--navy); font-size: 19px; margin-bottom: 12px;
+    line-height: 1.35; font-weight: 700;
+  }
+  .article-card p { font-size: 14px; line-height: 1.6; margin-bottom: 16px; }
+  .article-card a {
+    color: var(--blue); font-size: 14px;
+    font-weight: 600; text-decoration: none;
+  }
+
+  /* Contact */
+  form {
+    background: var(--white);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    margin-top: 40px;
+  }
+  form label {
+    display: block; margin-bottom: 6px;
+    font-size: 13px; font-weight: 600; color: var(--navy);
+    text-transform: uppercase; letter-spacing: 0.5px;
+  }
+  form input, form select, form textarea {
+    width: 100%; padding: 12px 14px;
+    border: 1px solid #DDD; border-radius: 6px;
+    font-size: 15px; margin-bottom: 18px;
+    font-family: inherit;
+  }
+  form input:focus, form textarea:focus, form select:focus {
+    outline: none; border-color: var(--blue);
+    box-shadow: 0 0 0 3px rgba(46, 117, 182, 0.15);
+  }
+  form textarea { min-height: 120px; resize: vertical; }
+  form button { width: 100%; padding: 16px; font-size: 16px; }
+
+  /* FOOTER */
+  footer {
+    background: var(--navy);
+    color: var(--white);
+    padding: 50px 0 30px;
+    text-align: center;
+  }
+  footer .container { display: flex; flex-direction: column; gap: 16px; align-items: center; }
+  footer .links { display: flex; gap: 28px; }
+  footer a { color: rgba(255,255,255,0.85); text-decoration: none; font-size: 14px; }
+  footer a:hover { color: var(--white); }
+  footer .copyright { font-size: 13px; opacity: 0.65; margin-top: 12px; }
+
+  /* Responsive */
+  @media (max-width: 900px) {
+    .three-col, .articles, .pricing { grid-template-columns: 1fr; }
+    .timeline, .eight-grid { grid-template-columns: repeat(2, 1fr); }
+    .two-col { grid-template-columns: 1fr; }
+    .hero h1 { font-size: 36px; }
+    .hero .subhead { font-size: 18px; }
+    h2 { font-size: 28px; }
+    nav ul { gap: 16px; }
+    nav .cta { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="container">
+    <div class="logo">Annie Stout <span>|</span> Consulting</div>
+    <ul>
+      <li><a href="file:///Users/annie/Library/Application%20Support/Claude/local-agent-mode-sessions/feb7b105-7e25-42a3-8dec-45b6423e3882/e420be90-108e-4f2a-875e-007307331834/local_6f508a27-d790-4436-9148-771cf1206de5/outputs/website_preview.html#home">Home</a></li>
+      <li><a href="file:///Users/annie/Library/Application%20Support/Claude/local-agent-mode-sessions/feb7b105-7e25-42a3-8dec-45b6423e3882/e420be90-108e-4f2a-875e-007307331834/local_6f508a27-d790-4436-9148-771cf1206de5/outputs/website_preview.html#about">About</a></li>
+      <li><a href="file:///Users/annie/Library/Application%20Support/Claude/local-agent-mode-sessions/feb7b105-7e25-42a3-8dec-45b6423e3882/e420be90-108e-4f2a-875e-007307331834/local_6f508a27-d790-4436-9148-771cf1206de5/outputs/website_preview.html#approach">Approach</a></li>
+      <li><a href="file:///Users/annie/Library/Application%20Support/Claude/local-agent-mode-sessions/feb7b105-7e25-42a3-8dec-45b6423e3882/e420be90-108e-4f2a-875e-007307331834/local_6f508a27-d790-4436-9148-771cf1206de5/outputs/website_preview.html#contact" class="cta">Book a Call</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HOME / HERO -->
+<section class="hero" id="home" style="border-bottom: none;">
+  <div class="container">
+    <h1>Most entrepreneurship living-learning communities underperform their promise.</h1>
+    <p class="subhead">I help universities diagnose where their LLCs leak value — and produce a defensible scorecard their provost will respect.</p>
+    <div class="cta-group">
+      <a href="file:///Users/annie/Library/Application%20Support/Claude/local-agent-mode-sessions/feb7b105-7e25-42a3-8dec-45b6423e3882/e420be90-108e-4f2a-875e-007307331834/local_6f508a27-d790-4436-9148-771cf1206de5/outputs/website_preview.html#approach" class="btn btn-primary">See how the work works →</a>
+      <a href="file:///Users/annie/Library/Application%20Support/Claude/local-agent-mode-sessions/feb7b105-7e25-42a3-8dec-45b6423e3882/e420be90-108e-4f2a-875e-007307331834/local_6f508a27-d790-4436-9148-771cf1206de5/outputs/website_preview.html#lead-magnet" class="btn btn-secondary">Take the 10-minute diagnostic</a>
+    </div>
+  </div>
+</section>
+
+<!-- THREE THINGS -->
+<section>
+  <div class="container">
+    <h2 class="center">What this practice does</h2>
+    <p class="lede">Three modes of work, each grounded in ten years of faculty experience and four years founding and directing an entrepreneurship LLC.</p>
+    <div class="three-col">
+      <div class="card">
+        <h3>Diagnose</h3>
+        <p>A six-week assessment of your LLC against eight dimensions of program health, with a written scorecard you can share with senior leadership.</p>
+      </div>
+      <div class="card">
+        <h3>Redesign</h3>
+        <p>Targeted revitalization across faculty engagement, curricular integration, and assessment architecture. Typically a 6–12 month engagement.</p>
+      </div>
+      <div class="card">
+        <h3>Equip</h3>
+        <p>Workshops, faculty cohort programs, and speaking engagements that build internal capacity rather than dependence on consultants.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY DIFFERENT -->
+<section style="background: var(--lightblue);">
+  <div class="container">
+    <div style="max-width: 820px; margin: 0 auto; text-align: center;">
+      <h2 style="text-align: center;">Faculty-first in a residence-life-first market.</h2>
+      <p style="font-size: 18px; line-height: 1.75; color: var(--grey); margin-top: 20px;">
+        Most LLC consultants come from residence life or student affairs. Curricular integration and faculty engagement are the two dimensions where most entrepreneurship LLCs underperform — and the two dimensions student affairs consultants cannot credibly diagnose.
+      </p>
+      <p style="font-size: 18px; line-height: 1.75; color: var(--grey); margin-top: 20px;">
+        I spent ten years as faculty. Four of those running an entrepreneurship LLC. I've built one from the inside, recovered from the failures most institutions are about to make, and learned where the real leverage points live.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- LEAD MAGNET -->
+<section id="lead-magnet">
+  <div class="container">
+    <div class="lead-magnet">
+      <h2>Find out where your LLC is leaking value — in 10 minutes</h2>
+      <p>The Quick-Read Diagnostic is a 15-question self-assessment that gives operators a fast read on the health of their entrepreneurship LLC. Free, no payment required.</p>
+      <a href="file:///Users/annie/Library/Application%20Support/Claude/local-agent-mode-sessions/feb7b105-7e25-42a3-8dec-45b6423e3882/e420be90-108e-4f2a-875e-007307331834/local_6f508a27-d790-4436-9148-771cf1206de5/outputs/website_preview.html#contact" class="btn">Download the diagnostic →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <h2 style="margin-bottom: 36px;">About</h2>
+    <div class="two-col">
+      <div class="prose">
+        <p class="callout">Faculty by training. Practitioner by experience. Now consulting on what most institutions get wrong about entrepreneurship LLCs.</p>
+        <p>For the past ten years, I taught entrepreneurship at Florida Gulf Coast University, where I founded and directed an entrepreneurship Living-Learning Community from the ground up. That work — admitting students, building the curriculum, recruiting faculty, defending outcomes — is what informs every engagement I take on now. I know where these programs leak value because I spent four years building the structures that prevent it.</p>
+        <p>My path into this work wasn't traditional. A BFA in Theatre. An MBA. An M.Ed. Three degrees that look like a hiring committee's puzzle and have turned out to be the exact toolkit for the work I do. I think like a storyteller, plan like a business strategist, and design like an educator. Living-learning communities require all three.</p>
+        <p>At FGCU, I designed and coordinated courses in entrepreneurial mindset, venture promotion, and creativity. I co-direct the Faculty Fellows program, which has produced entrepreneurship-integrated courses across Engineering, Math, Education, Health, Hospitality, Legal Studies, and Music. I coordinate fifteen sections of Introduction to Entrepreneurship across online, hybrid, and traditional formats. I manage dual-enrollment partnerships with five regional high schools.</p>
+        <p>That experience — faculty member, course designer, LLC founder, Faculty Fellows co-director — is the perspective most institutions know they need but cannot source from typical residence life or student affairs consulting.</p>
+        <p>What drives me hasn't changed since the classroom. I want students to leave more confident, more curious, and more capable than when they walked in — and I want the programs that serve them to be built strongly enough to last.</p>
+      </div>
+      <aside class="sidebar">
+        <h4>Quick Facts</h4>
+        <ul>
+          <li><strong>Based in</strong>Florida</li>
+          <li><strong>Available for</strong>Diagnostic engagements, redesign, workshops, speaking</li>
+          <li><strong>FGCU Roles</strong>Entrepreneurship Faculty · LLC Founder · Faculty Fellows Co-Director · General Education Committee</li>
+          <li><strong>Recognition</strong>Junior Faculty of the Year 2022 · RSO Service-Learning Excellence Award 2025 · John Herman Award Nominee 2026</li>
+          <li><strong>Speaking</strong>Available for conferences, board meetings, donor events</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- APPROACH -->
+<section id="approach" style="background: var(--lightgrey);">
+  <div class="container">
+    <h2 class="center">Six weeks. One scorecard. A clear path forward.</h2>
+    <p class="lede">The Discovery Package is the entry point for most engagements. It produces a written diagnostic, a prioritized action plan, and a defensible answer to the question "Is this program working?"</p>
+
+    <h3 style="text-align: center; color: var(--navy); font-size: 16px; letter-spacing: 1.5px; text-transform: uppercase; margin-top: 60px;">The eight dimensions we assess</h3>
+    <div class="eight-grid">
+      <div class="dim">Mission &amp; Identity Clarity</div>
+      <div class="dim">Curricular Integration</div>
+      <div class="dim">Faculty Engagement Depth</div>
+      <div class="dim">Cross-Unit Alignment</div>
+      <div class="dim">Student Experience Design</div>
+      <div class="dim">Resource Adequacy</div>
+      <div class="dim">Assessment Maturity</div>
+      <div class="dim">Equity &amp; Access</div>
+    </div>
+
+    <h3 style="text-align: center; color: var(--navy); font-size: 16px; letter-spacing: 1.5px; text-transform: uppercase; margin-top: 70px;">How a Discovery Package works</h3>
+    <div class="timeline">
+      <div class="step"><div class="num">1</div><h4>Week 1</h4><p>Kickoff &amp; document request</p></div>
+      <div class="step"><div class="num">2</div><h4>Week 2</h4><p>Data review &amp; leadership interviews</p></div>
+      <div class="step"><div class="num">3</div><h4>Week 3</h4><p>Operational stakeholder interviews</p></div>
+      <div class="step"><div class="num">4</div><h4>Week 4</h4><p>Student, alumni, parent voice</p></div>
+      <div class="step"><div class="num">5</div><h4>Week 5</h4><p>Scoring &amp; draft recommendations</p></div>
+      <div class="step"><div class="num">6</div><h4>Week 6</h4><p>Final report &amp; live readout</p></div>
+    </div>
+
+    <h3 style="text-align: center; color: var(--navy); font-size: 16px; letter-spacing: 1.5px; text-transform: uppercase; margin-top: 70px;">Investment</h3>
+    <div class="pricing">
+      <div class="price-card">
+        <h3>Discovery Package</h3>
+        <div class="price">$22,500</div>
+        <div class="duration">6 weeks · Single LLC</div>
+        <p>The standard engagement. Eight-dimension health diagnostic, stakeholder voice, written report, executive deck, live readout.</p>
+      </div>
+      <div class="price-card featured">
+        <div class="badge">Most Popular</div>
+        <h3>Discovery Plus</h3>
+        <div class="price">$32,500</div>
+        <div class="duration">8 weeks · Single LLC</div>
+        <p>Discovery Package plus equity audit and peer benchmarking. The right scope for institutions presenting to a board or donor.</p>
+      </div>
+      <div class="price-card">
+        <h3>Multi-Community Diagnostic</h3>
+        <div class="price">$45,000</div>
+        <div class="duration">8 weeks · 2–3 LLCs</div>
+        <p>Parallel assessment across multiple LLCs. The right scope for institutions evaluating their full LLC portfolio.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ARTICLES -->
+<section>
+  <div class="container">
+    <h2 class="center">Recent writing</h2>
+    <p class="lede">Thinking out loud on the gap between LLC promise and LLC practice.</p>
+    <div class="articles">
+      <div class="article-card">
+        <div class="tag">Foundational</div>
+        <h3>The Five Levels of Faculty Engagement in Entrepreneurship LLCs</h3>
+        <p>Why most living-learning communities are stuck at Level 2 — and what it would take to move them.</p>
+        <a href="file:///Users/annie/Library/Application%20Support/Claude/local-agent-mode-sessions/feb7b105-7e25-42a3-8dec-45b6423e3882/e420be90-108e-4f2a-875e-007307331834/local_6f508a27-d790-4436-9148-771cf1206de5/outputs/website_preview.html#">Read the article →</a>
+      </div>
+      <div class="article-card">
+        <div class="tag">Diagnostic</div>
+        <h3>Why Most Entrepreneurship LLCs Underperform Their Promise</h3>
+        <p>The structural reasons institutions can't move the retention numbers their brochures advertise.</p>
+        <a href="file:///Users/annie/Library/Application%20Support/Claude/local-agent-mode-sessions/feb7b105-7e25-42a3-8dec-45b6423e3882/e420be90-108e-4f2a-875e-007307331834/local_6f508a27-d790-4436-9148-771cf1206de5/outputs/website_preview.html#">Read the article →</a>
+      </div>
+      <div class="article-card">
+        <div class="tag">Practitioner Notes</div>
+        <h3>The Provost Conversation You Probably Haven't Had Yet</h3>
+        <p>Faculty engagement doesn't move because of passion. It moves because of incentives.</p>
+        <a href="file:///Users/annie/Library/Application%20Support/Claude/local-agent-mode-sessions/feb7b105-7e25-42a3-8dec-45b6423e3882/e420be90-108e-4f2a-875e-007307331834/local_6f508a27-d790-4436-9148-771cf1206de5/outputs/website_preview.html#">Read the article →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="background: var(--lightblue);">
+  <div class="container">
+    <h2 class="center">Tell me about your LLC.</h2>
+    <p class="lede">The fastest path is a 30-minute scoping call. Or send me a note and I'll respond within two business days.</p>
+    <div style="max-width: 680px; margin: 0 auto;">
+      <form onsubmit="event.preventDefault(); alert(&#39;Demo form — connect to your form service (Formspree, Tally, Typeform, etc.) when you launch.&#39;);">
+        <label>Name</label>
+        <input type="text" required="">
+        <label>Institution</label>
+        <input type="text" required="">
+        <label>Your Role</label>
+        <input type="text" placeholder="e.g., Director of Residence Life, VP Student Affairs">
+        <label>Email</label>
+        <input type="email" required="">
+        <label>What's prompting you to reach out?</label>
+        <textarea placeholder="A few sentences on your LLC and what you&#39;re trying to figure out."></textarea>
+        <label>Preferred Next Step</label>
+        <select>
+          <option>Scoping call</option>
+          <option>Receive a proposal</option>
+          <option>Speaking inquiry</option>
+          <option>Just exploring</option>
+        </select>
+        <button type="submit" class="btn btn-primary">Send →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="logo" style="color: white; font-size: 18px;">Annie Stout <span style="color: var(--accent);">|</span> Consulting</div>
+    <p style="font-size: 14px; opacity: 0.85; max-width: 480px;">Helping universities build entrepreneurship LLCs that faculty engage with — and that move retention.</p>
+    <div class="links">
+      <a href="file:///Users/annie/Library/Application%20Support/Claude/local-agent-mode-sessions/feb7b105-7e25-42a3-8dec-45b6423e3882/e420be90-108e-4f2a-875e-007307331834/local_6f508a27-d790-4436-9148-771cf1206de5/outputs/website_preview.html#about">About</a>
+      <a href="file:///Users/annie/Library/Application%20Support/Claude/local-agent-mode-sessions/feb7b105-7e25-42a3-8dec-45b6423e3882/e420be90-108e-4f2a-875e-007307331834/local_6f508a27-d790-4436-9148-771cf1206de5/outputs/website_preview.html#approach">Approach</a>
+      <a href="file:///Users/annie/Library/Application%20Support/Claude/local-agent-mode-sessions/feb7b105-7e25-42a3-8dec-45b6423e3882/e420be90-108e-4f2a-875e-007307331834/local_6f508a27-d790-4436-9148-771cf1206de5/outputs/website_preview.html#contact">Contact</a>
+      <a href="mailto:hello@example.com">Email</a>
+      <a href="file:///Users/annie/Library/Application%20Support/Claude/local-agent-mode-sessions/feb7b105-7e25-42a3-8dec-45b6423e3882/e420be90-108e-4f2a-875e-007307331834/local_6f508a27-d790-4436-9148-771cf1206de5/outputs/website_preview.html#" target="_blank">LinkedIn</a>
+    </div>
+    <p class="copyright">© 2026 Annie Stout Consulting. All rights reserved.</p>
+  </div>
+</footer>
+
+
+
+</body></html>
